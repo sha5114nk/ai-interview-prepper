@@ -1,0 +1,32 @@
+# node / package managers
+node_modules/
+.pnpm-store/
+npm-debug.log*
+yarn-error.log
+pnpm-debug.log
+
+# Next.js build and output
+.next/
+out/
+
+# TypeScript
+*.tsbuildinfo
+
+# Local env files (do NOT commit secrets)
+.env
+.env.local
+.env.*.local
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Logs & coverage
+coverage/
+*.log
+
+# Misc
+dist/
+tmp/
+
